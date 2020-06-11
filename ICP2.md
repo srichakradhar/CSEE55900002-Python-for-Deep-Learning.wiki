@@ -1,11 +1,13 @@
 ## CSEE 5590 0002 Python for Deep Learning
 ### ICP 2
+> **No.** 49 <br>
+> **Group** 12
 
-## Name: Srichakradhar Reddy
-#### student ID: 16298670
-#### email: snp8b@umsystem.edu
+> **Name**: Srichakradhar Reddy <br>
+> **student ID**: 16298670 <br>
+> **email**: snp8b@umsystem.edu <br>
 
-Reads weights (lbs.) of N students into a list and convert these weights
+## Task 1:Reads weights (lbs.) of N students into a list and convert these weights
 to kilograms in a separate list using:
 1) Loops and
 2) List comprehensions
@@ -13,7 +15,6 @@ N: No of students (Read input from user)
 Ex: L1: [150, 155, 145, 148]
 Output: [68.03, 70.3, 65.77, 67.13]
 
-## Task 1:
 ```py
 def main():
     n_students = input("Number of students: ")
