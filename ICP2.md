@@ -10,11 +10,11 @@
 ## Task 1:
 Reads weights (lbs.) of N students into a list and convert these weights
 to kilograms in a separate list using:
-1) Loops and
-2) List comprehensions
-N: No of students (Read input from user)
-Ex: L1: [150, 155, 145, 148]
-Output: [68.03, 70.3, 65.77, 67.13]
+1) Loops and <br>
+2) List comprehensions <br>
+N: No of students (Read input from user) <br>
+Ex: L1: [150, 155, 145, 148] <br>
+Output: [68.03, 70.3, 65.77, 67.13] <br>
 
 [1_weights.py](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/blob/master/ICP2/1_weight.py)
 ```py
@@ -71,9 +71,9 @@ The Weights in kgs: [68.04, 70.31, 65.77, 67.13]
 
 ## Task 2:
 Write a program that returns every other char of a given string starting with first
-using a function named “string_alternative”
-Str = “Good evening”
-Output: Go vnn
+using a function named “string_alternative” <br>
+Str = “Good evening” <br>
+Output: Go vnn <br>
 Note: You need to create a function named “string_alternative” for this program
 and call it from main function.
 
