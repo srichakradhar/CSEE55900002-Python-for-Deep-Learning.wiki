@@ -7,7 +7,8 @@
 > **student ID**: 16298670 <br>
 > **email**: snp8b@umsystem.edu <br>
 
-## Task 1:Reads weights (lbs.) of N students into a list and convert these weights
+## Task 1:
+Reads weights (lbs.) of N students into a list and convert these weights
 to kilograms in a separate list using:
 1) Loops and
 2) List comprehensions
