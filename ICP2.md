@@ -16,6 +16,7 @@ N: No of students (Read input from user)
 Ex: L1: [150, 155, 145, 148]
 Output: [68.03, 70.3, 65.77, 67.13]
 
+[1_weights.py](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/blob/master/ICP2/1_weight.py)
 ```py
 def main():
     n_students = input("Number of students: ")
@@ -75,6 +76,8 @@ Str = “Good evening”
 Output: Go vnn
 Note: You need to create a function named “string_alternative” for this program
 and call it from main function.
+
+[2_alternate_char.py](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/blob/master/ICP2/2_alternate_char.py)
 ```py
 def main():
     # get the input string from user
@@ -99,6 +102,7 @@ Output: Go vnn!
 
 
 ## Task 3:
+[3_word_count.py](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/blob/master/ICP2/3_word_count.py)
 ```py
 from collections import Counter
 
