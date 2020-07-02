@@ -6,5 +6,5 @@ Welcome to the CSEE55900002-Python-for-Deep-Learning wiki!
 * [ICP5](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/ICP5)
 * [ICP6](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/ICP6)
 * [ICP7](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/ICP7)
-* [ICP8](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/ICP8)
-* [ICP9](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/ICP9)
+* [DL1](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/DL1)
+* [DL2](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/DL2)
