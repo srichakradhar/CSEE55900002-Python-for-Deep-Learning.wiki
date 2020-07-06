@@ -8,3 +8,4 @@ Welcome to the CSEE55900002-Python-for-Deep-Learning wiki!
 * [ICP7](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/ICP7)
 * [DL1](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/DL1)
 * [DL2](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/DL2)
+* [Exam1](https://github.com/srichakradhar/CSEE55900002-Python-for-Deep-Learning/wiki/Exam-1)
