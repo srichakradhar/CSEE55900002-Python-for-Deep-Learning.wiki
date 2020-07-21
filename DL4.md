@@ -1,5 +1,5 @@
 ## CSEE 5590 0002 Python for Deep Learning
-### Deep Learning 1
+### Deep Learning 4
 > **No.** 49 <br>
 > **Group** 12
 
